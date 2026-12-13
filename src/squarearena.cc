@@ -514,7 +514,6 @@ void SquareArena::show_map(int x_width, int y_width)
 	}
 
 	_party_is_moving = false;
-	blit();
 
 	// Keep only those sound effects playing that were added this time 'round...
 	for (auto itr = playlist.begin(); itr != playlist.end(); itr++) {

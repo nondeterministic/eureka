@@ -307,9 +307,6 @@ int SDLWindow::blit_entire_window_texture()
 	else
 		return result;
 
-	// Might be necessary due to some refresh / double buffering stuff that I read about but do not fully understand.  :-P
-	SDL_RenderPresent(_renderer);
-	SDL_RenderPresent(_renderer);
 	SDL_RenderPresent(_renderer);
 
 	return result;
