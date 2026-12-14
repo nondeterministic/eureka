@@ -1,6 +1,10 @@
 NEWS eureka
 ===========
 
+eureka 0.3.0                                                               under development
+--------------------------------------------------------------------------------------------
+- Removed some flicker / blitting issues
+
 eureka 0.2.0                                                Thu 21 May 2020 08:23:08 PM CEST
 --------------------------------------------------------------------------------------------
 - Updated program dependency of Boost library to v1.7.x
