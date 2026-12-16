@@ -1,4 +1,4 @@
-EXTRA_DIST = intro.png charset.png frame.png intro.ogg main.ogg Demoworld.xml COPYRIGHT # Mittelerde.xml
+EXTRA_DIST = intro.png charset.png frame.png intro.ogg Demoworld.xml COPYRIGHT # Mittelerde.xml
 
 SUBDIRS = Demoworld leibniz # Mittelerde
 
